@@ -1,0 +1,10 @@
+a = int(input("1-бумага,2-ножницы,3-камень "))
+import random
+b = random.randint(1,3)
+print("Вы:",a, "Компьютер:", b)
+if b == 1 and a == 3 or b == 2 and a == 1 or b == 3 and a == 2:
+    print("Компьютер победил!")
+elif b == 3 and a == 1 or b == 1 and a == 2 or b == 2 and a == 3:
+    print("Вы победили")
+else:
+    print("Ничья")
